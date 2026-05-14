@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Outfit:wght@100..900&display=swap');
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-heading: "Fredoka", sans-serif;
+  --font-sans: "Outfit", sans-serif;
+  
+  /* Recipe 2: Playful & Vibrant */
+  --color-background: #FFFDF0; /* Soft Butter Cream */
+  --color-foreground: #2D2D2D;
+  
+  --color-primary: #FFB347; /* Bright Orange */
+  --color-primary-foreground: #FFFFFF;
+  
+  --color-secondary: #FFD1DC; /* Soft Pink */
+  --color-secondary-foreground: #2D2D2D;
+
+  --color-accent: #B0E0E6; /* Powder Blue */
+  --color-accent-foreground: #2D2D2D;
+  
+  --color-card: #FFFFFF;
+  --color-card-foreground: #2D2D2D;
+  
+  --color-border: #F0EAD6;
+  --color-input: #FFFFFF;
+  --color-ring: #FFB347;
+
+  --radius-xl: 2rem;
+  --radius-2xl: 3rem;
+  
+  /* Custom Shadows for "Sticker" or "Button" feel */
+  --shadow-cartoon: 4px 4px 0px rgba(0,0,0,0.1);
+  --shadow-cartoon-hover: 6px 6px 0px rgba(0,0,0,0.15);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading tracking-normal;
+  }
+}
+
+/* Custom Cartoon Utility Classes */
+.cartoon-card {
+  @apply rounded-[2.5rem] border-4 border-primary/20 shadow-cartoon hover:shadow-cartoon-hover transition-all duration-300;
+}
+
+.cartoon-button {
+  @apply rounded-full border-b-4 border-black/10 active:translate-y-1 active:border-b-0 transition-all font-bold tracking-wide;
+}
+
+
+
+
+.dark {
+    --background: oklch(0.145 0 0);
+    --foreground: oklch(0.985 0 0);
+    --card: oklch(0.205 0 0);
+    --card-foreground: oklch(0.985 0 0);
+    --popover: oklch(0.205 0 0);
+    --popover-foreground: oklch(0.985 0 0);
+    --primary: oklch(0.922 0 0);
+    --primary-foreground: oklch(0.205 0 0);
+    --secondary: oklch(0.269 0 0);
+    --secondary-foreground: oklch(0.985 0 0);
+    --muted: oklch(0.269 0 0);
+    --muted-foreground: oklch(0.708 0 0);
+    --accent: oklch(0.269 0 0);
+    --accent-foreground: oklch(0.985 0 0);
+    --destructive: oklch(0.704 0.191 22.216);
+    --border: oklch(1 0 0 / 10%);
+    --input: oklch(1 0 0 / 15%);
+    --ring: oklch(0.556 0 0);
+    --chart-1: oklch(0.87 0 0);
+    --chart-2: oklch(0.556 0 0);
+    --chart-3: oklch(0.439 0 0);
+    --chart-4: oklch(0.371 0 0);
+    --chart-5: oklch(0.269 0 0);
+    --sidebar: oklch(0.205 0 0);
+    --sidebar-foreground: oklch(0.985 0 0);
+    --sidebar-primary: oklch(0.488 0.243 264.376);
+    --sidebar-primary-foreground: oklch(0.985 0 0);
+    --sidebar-accent: oklch(0.269 0 0);
+    --sidebar-accent-foreground: oklch(0.985 0 0);
+    --sidebar-border: oklch(1 0 0 / 10%);
+    --sidebar-ring: oklch(0.556 0 0);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+    }
+  body {
+    @apply bg-background text-foreground;
+    }
+  html {
+    @apply font-sans;
+    }
+}

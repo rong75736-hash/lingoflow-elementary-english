@@ -1,0 +1,6 @@
+{
+  "name": "LingoFlow",
+  "description": "An interactive English learning application featuring vocabulary builders, grammar exercises, and an AI-powered practice partner.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
